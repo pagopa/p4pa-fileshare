@@ -132,6 +132,27 @@ See [application.yml](src/main/resources/application.yml) for each configurable 
 | DEBT_POSITIONS_WAIT_TIME_MILLIS          | DebtPositions retry waiting time (milliseconds)     | 500     |
 | DEBT_POSITIONS_PRINT_BODY_WHEN_ERROR     | To print body when an error occurs                  | true    |
 
+##### 🌀 KAFKA
+| ENV                                 | DESCRIPTION                                                        | DEFAULT  |
+|-------------------------------------|--------------------------------------------------------------------|----------|
+| KAFKA_BINDER_BROKER                 | Comma separated list of brokers to which the Kafka binder connects |          |
+| KAFKA_CONFIG_METADATA_CLUSTER_CHECK_ENABLED | To enable connectio metadata validation request toward broker      | false    |
+| KAFKA_CONFIG_SASL_MECHANISM         | SASL mechanism                                                     | PLAIN    |
+| KAFKA_CONFIG_SECURITY_PROTOCOL      | Security protocol                                                  | SASL_SSL |
+
+###### 📤 KAFKA PRODUCERS
+| ENV                                   | DESCRIPTION                                       | DEFAULT |
+|---------------------------------------|---------------------------------------------------|---------|
+| KAFKA_AUDIT_TOPIC                     | Topic where to publish audit event                |         |
+| KAFKA_AUDIT_PRODUCER_SASL_JAAS_CONFIG | JAAS Config string used to perform authentication |         |
+| KAFKA_AUDIT_RETRIES                   | Max retries                                       | 180000  |
+| KAFKA_AUDIT_REQUEST_TIMEOUT_MS        | Request timeout (milliseconds)                    | 60000   |
+
+#### 💼 Business logic
+| ENV                         | DESCRIPTION                                                                | DEFAULT |
+|-----------------------------|----------------------------------------------------------------------------|---------|
+| ENABLE_KAFKA_AUDIT_APPENDER | If true, it will send audit data towards kafka topic ($KAFKA_AUDIT_TOPIC). | true    |
+
 #### 🔑 keys
 | ENV                   | DESCRIPTION                                               | DEFAULT |
 |-----------------------|-----------------------------------------------------------|---------|
