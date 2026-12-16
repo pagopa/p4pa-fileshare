@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.fileshare.config;
 
-import it.gov.pagopa.pu.fileshare.util.UtilitiesTest;
+import it.gov.pagopa.pu.fileshare.utils.UtilitiesTest;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

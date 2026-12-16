@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.fileshare.config.json;
 
-import it.gov.pagopa.pu.fileshare.util.Constants;
+import it.gov.pagopa.pu.fileshare.utils.Constants;
 import org.springframework.context.annotation.Configuration;
 import tools.jackson.core.JsonParser;
 import tools.jackson.databind.DeserializationContext;

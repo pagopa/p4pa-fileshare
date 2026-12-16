@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.fileshare.util;
+package it.gov.pagopa.pu.fileshare.utils;
 
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;

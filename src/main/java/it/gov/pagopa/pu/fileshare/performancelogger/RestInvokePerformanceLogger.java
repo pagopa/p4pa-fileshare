@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.fileshare.performancelogger;
 
 import it.gov.pagopa.pu.fileshare.security.SecurityUtils;
-import it.gov.pagopa.pu.fileshare.util.Utilities;
+import it.gov.pagopa.pu.fileshare.utils.Utilities;
 import jakarta.annotation.Nonnull;
 import org.springframework.http.HttpRequest;
 import org.springframework.http.client.ClientHttpRequestExecution;

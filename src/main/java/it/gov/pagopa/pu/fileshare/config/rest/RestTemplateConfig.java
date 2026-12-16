@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.fileshare.config.rest;
 
 import it.gov.pagopa.pu.fileshare.performancelogger.RestInvokePerformanceLogger;
-import it.gov.pagopa.pu.fileshare.util.HttpUtils;
+import it.gov.pagopa.pu.fileshare.utils.HttpUtils;
 import it.gov.pagopa.pu.fileshare.security.SecurityUtils;
 import jakarta.annotation.Nonnull;
 import lombok.extern.slf4j.Slf4j;

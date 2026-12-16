@@ -1,7 +1,7 @@
 package it.gov.pagopa.pu.fileshare.config.json;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
-import it.gov.pagopa.pu.fileshare.util.Constants;
+import it.gov.pagopa.pu.fileshare.utils.Constants;
 import org.springframework.beans.factory.config.BeanDefinition;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
