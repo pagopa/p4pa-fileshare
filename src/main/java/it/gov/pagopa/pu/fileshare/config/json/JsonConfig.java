@@ -6,6 +6,7 @@ import org.springframework.beans.factory.config.BeanDefinition;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.context.annotation.Scope;
+import org.springframework.data.web.config.EnableSpringDataWebSupport;
 import tools.jackson.databind.DeserializationFeature;
 import tools.jackson.databind.JacksonModule;
 import tools.jackson.databind.SerializationFeature;
@@ -16,7 +17,7 @@ import java.time.LocalDateTime;
 import java.time.OffsetDateTime;
 
 @Configuration
-//@EnableSpringDataWebSupport To avoid if using spring data rest
+@EnableSpringDataWebSupport
 public class JsonConfig {
 
   @Bean
