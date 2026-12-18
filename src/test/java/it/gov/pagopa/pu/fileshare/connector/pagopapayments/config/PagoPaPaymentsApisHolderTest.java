@@ -2,16 +2,10 @@ package it.gov.pagopa.pu.fileshare.connector.pagopapayments.config;
 
 import it.gov.pagopa.pu.fileshare.config.json.JsonConfig;
 import it.gov.pagopa.pu.fileshare.connector.BaseApiHolderTest;
-import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-import org.mockito.Mock;
-import org.mockito.Mockito;
 import org.mockito.junit.jupiter.MockitoExtension;
-import org.springframework.boot.restclient.RestTemplateBuilder;
-import org.springframework.core.ParameterizedTypeReference;
-import org.springframework.web.util.DefaultUriBuilderFactory;
 
 import static org.mockito.Mockito.when;
 
@@ -25,16 +19,14 @@ class PagoPaPaymentsApisHolderTest extends BaseApiHolderTest {
 
   @BeforeEach
   void setUp() {
-    when(restTemplateBuilderMock.build()).thenReturn(restTemplateMock);
-    when(restTemplateMock.getUriTemplateHandler()).thenReturn(new DefaultUriBuilderFactory());
-
     apiClientConfig = PagoPaPaymentsApiClientConfig.builder()
       .baseUrl("http://example.com")
       .maxAttempts(3)
+      .printBodyWhenError(true)
       .build();
-    apisHolder = new PagoPaPaymentsApisHolder(apiClientConfig, restTemplateBuilderMock, new JsonConfig().objectMapperJackson3());
+    apisHolder = new PagoPaPaymentsApisHolder(apiClientConfig, restClientBuilder, new JsonConfig().objectMapperJackson3());
 
-    verifyHttpClientErrorJsonBodyHandlerConfiguration(apisHolder.getPrintPaymentNoticeApi(null));
+    verifyApplicationNameConfiguration(apisHolder.getPrintPaymentNoticeApi(null));
   }
 
   @AfterEach
@@ -52,6 +44,15 @@ class PagoPaPaymentsApisHolderTest extends BaseApiHolderTest {
         apisHolder.getPrintPaymentNoticeApi(accessToken)
           .getSignedUrl(1L, "folderId"),
       new ParameterizedTypeReference<>() {
+      });
+  }
+
+  @Test
+  void testClientErrorHandling() {
+    assertClientErrorTranscodedWithoutRetry(accessToken ->
+        apisHolder.getPrintPaymentNoticeApi(accessToken)
+          .getSignedUrl(1L, "folderId"),
+      new ParameterizedTypeReference<>() {
       }
     );
   }
@@ -62,8 +63,6 @@ class PagoPaPaymentsApisHolderTest extends BaseApiHolderTest {
       accessToken ->
         apisHolder.getPrintPaymentNoticeApi(accessToken)
           .getSignedUrl(1L, "folderId"),
-      new ParameterizedTypeReference<>() {
-      },
       apisHolder::unload);
   }
 }
