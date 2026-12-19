@@ -6,10 +6,9 @@ import it.gov.pagopa.pu.pagopapayments.client.generated.PrintPaymentNoticeApi;
 import it.gov.pagopa.pu.pagopapayments.dto.generated.PagoPaPaymentsErrorDTO;
 import it.gov.pagopa.pu.pagopapayments.generated.ApiClient;
 import jakarta.annotation.PreDestroy;
-import org.springframework.boot.restclient.RestTemplateBuilder;
 import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Service;
-import org.springframework.web.client.RestTemplate;
+import org.springframework.web.client.RestClient;
 import tools.jackson.databind.json.JsonMapper;
 
 @Lazy
