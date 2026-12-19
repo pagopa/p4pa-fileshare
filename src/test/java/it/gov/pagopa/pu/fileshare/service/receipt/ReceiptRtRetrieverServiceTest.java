@@ -8,7 +8,7 @@ import it.gov.pagopa.pu.fileshare.exception.custom.OrganizationMissMatchExceptio
 import it.gov.pagopa.pu.fileshare.exception.custom.ReceiptNotFoundException;
 import it.gov.pagopa.pu.fileshare.service.AuthorizationService;
 import it.gov.pagopa.pu.fileshare.service.FileStorerService;
-import it.gov.pagopa.pu.fileshare.util.TestUtils;
+import it.gov.pagopa.pu.fileshare.utils.TestUtils;
 import it.gov.pagopa.pu.auth.dto.generated.UserInfo;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Assertions;

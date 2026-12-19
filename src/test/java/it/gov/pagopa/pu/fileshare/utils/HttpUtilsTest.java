@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.fileshare.util;
+package it.gov.pagopa.pu.fileshare.utils;
 
 import it.gov.pagopa.pu.fileshare.config.rest.HttpClientConfig;
 import org.apache.hc.client5.http.HttpRoute;
