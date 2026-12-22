@@ -4,7 +4,7 @@ import it.gov.pagopa.pu.fileshare.dto.generated.ErrorFieldDTO;
 import it.gov.pagopa.pu.fileshare.dto.generated.FileshareErrorDTO;
 import it.gov.pagopa.pu.fileshare.exception.transcoder.ExceptionMessageTranscoded;
 import it.gov.pagopa.pu.fileshare.exception.transcoder.ExceptionMessageTranscoderService;
-import it.gov.pagopa.pu.fileshare.util.Utilities;
+import it.gov.pagopa.pu.fileshare.utils.Utilities;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.validation.ValidationException;

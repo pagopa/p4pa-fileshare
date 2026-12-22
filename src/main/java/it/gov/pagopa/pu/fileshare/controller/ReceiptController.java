@@ -3,7 +3,7 @@ package it.gov.pagopa.pu.fileshare.controller;
 import it.gov.pagopa.pu.fileshare.controller.generated.ReceiptApi;
 import it.gov.pagopa.pu.fileshare.security.SecurityUtils;
 import it.gov.pagopa.pu.fileshare.service.receipt.ReceiptRtRetrieverService;
-import it.gov.pagopa.pu.fileshare.util.Utilities;
+import it.gov.pagopa.pu.fileshare.utils.Utilities;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.core.io.Resource;
 import org.springframework.http.ResponseEntity;
