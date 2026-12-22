@@ -1,6 +1,6 @@
 package it.gov.pagopa.pu.fileshare.performancelogger;
 
-import it.gov.pagopa.pu.fileshare.util.MemoryAppender;
+import it.gov.pagopa.pu.fileshare.utils.MemoryAppender;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.ServletRequest;

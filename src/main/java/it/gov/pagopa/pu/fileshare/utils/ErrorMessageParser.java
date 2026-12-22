@@ -1,4 +1,4 @@
-package it.gov.pagopa.pu.fileshare.util;
+package it.gov.pagopa.pu.fileshare.utils;
 
 import org.apache.commons.lang3.StringUtils;
 

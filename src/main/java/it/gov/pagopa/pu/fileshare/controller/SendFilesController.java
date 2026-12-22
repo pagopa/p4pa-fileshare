@@ -5,7 +5,7 @@ import it.gov.pagopa.pu.fileshare.controller.generated.SendFilesApi;
 import it.gov.pagopa.pu.fileshare.dto.FileResourceDTO;
 import it.gov.pagopa.pu.fileshare.security.SecurityUtils;
 import it.gov.pagopa.pu.fileshare.service.send.SendFileFacadeService;
-import it.gov.pagopa.pu.fileshare.util.Utilities;
+import it.gov.pagopa.pu.fileshare.utils.Utilities;
 import it.gov.pagopa.pu.sendnotification.dto.generated.StartNotificationResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.core.io.Resource;

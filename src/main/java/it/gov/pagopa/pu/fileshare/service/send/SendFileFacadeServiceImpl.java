@@ -1,5 +1,6 @@
 package it.gov.pagopa.pu.fileshare.service.send;
 
+import it.gov.pagopa.pu.auth.dto.generated.UserInfo;
 import it.gov.pagopa.pu.fileshare.connector.send_notification.NotificationService;
 import it.gov.pagopa.pu.fileshare.dto.FileResourceDTO;
 import it.gov.pagopa.pu.fileshare.dto.SaveFileResultDTO;
@@ -9,12 +10,10 @@ import it.gov.pagopa.pu.fileshare.exception.custom.OrganizationMissMatchExceptio
 import it.gov.pagopa.pu.fileshare.service.FileService;
 import it.gov.pagopa.pu.fileshare.service.FileStorerService;
 import it.gov.pagopa.pu.fileshare.service.UserAuthorizationService;
-import it.gov.pagopa.pu.fileshare.util.AESUtils;
-import it.gov.pagopa.pu.auth.dto.generated.UserInfo;
+import it.gov.pagopa.pu.fileshare.utils.AESUtils;
 import it.gov.pagopa.pu.sendnotification.dto.generated.LoadFileRequest;
 import it.gov.pagopa.pu.sendnotification.dto.generated.SendNotificationDTO;
 import it.gov.pagopa.pu.sendnotification.dto.generated.StartNotificationResponse;
-import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.core.io.InputStreamResource;
 import org.springframework.stereotype.Service;
@@ -28,7 +27,6 @@ import java.util.Base64;
 
 import static it.gov.pagopa.pu.fileshare.service.FileStorerService.concatenatePaths;
 
-@Slf4j
 @Service
 public class SendFileFacadeServiceImpl implements SendFileFacadeService {
 
